@@ -1,0 +1,4 @@
+(executable
+ (public_name smorgasbord-verificator)
+ (name main)
+ (libraries smorgasbord_verificator))
