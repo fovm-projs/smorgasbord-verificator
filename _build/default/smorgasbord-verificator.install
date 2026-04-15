@@ -1,0 +1,8 @@
+lib: [
+  "_build/install/default/lib/smorgasbord-verificator/META"
+  "_build/install/default/lib/smorgasbord-verificator/dune-package"
+  "_build/install/default/lib/smorgasbord-verificator/opam"
+]
+bin: [
+  "_build/install/default/bin/smorgasbord-verificator"
+]
