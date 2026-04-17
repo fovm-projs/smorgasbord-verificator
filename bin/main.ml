@@ -1,5 +1,3 @@
-open Smorgasbord_verificator
-
 let some_ast = Parser.List[
   Parser.Atom "hey"
 ];;

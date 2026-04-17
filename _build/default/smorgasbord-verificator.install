@@ -6,3 +6,7 @@ lib: [
 bin: [
   "_build/install/default/bin/smorgasbord-verificator"
 ]
+doc: [
+  "_build/install/default/doc/smorgasbord-verificator/LICENSE"
+  "_build/install/default/doc/smorgasbord-verificator/README.md"
+]
